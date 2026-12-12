@@ -1,0 +1,6 @@
+# Binarios y archivos generados
+rr
+rr.exe
+*.o
+*.out
+*.exe
